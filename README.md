@@ -42,3 +42,9 @@ Bhuwan Adhikari
 Electronics, Communication & Information Engineering  
 mebhuwan132@gmail.com
 https://www.linkedin.com/in/bhuwan-adhikari-10b563278/
+```
+
+## Project Workflow
+
+To run the project, first execute train_model.py to train the model.
+Then, run app.py to launch the Streamlit web application.
